@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-04",
+  "actualizado": "2026-11-14",
   "nota": "Para agregar una ciudad nueva, añádela a esta lista. Con \"pronto\": true aparece como 'Muy pronto' sin enlace.",
   "ciudades": [
     {
@@ -199,6 +199,17 @@
         "en": "Norway"
       },
       "url": "https://haroldco45.github.io/svalbard-para-latinos/"
+    },
+    {
+      "id": "monteria",
+      "flag": "🇨🇴",
+      "es": "Montería",
+      "en": "Montería",
+      "pais": {
+        "es": "Colombia",
+        "en": "Colombia"
+      },
+      "url": "https://haroldco45.github.io/monteria-para-latinos/"
     }
   ]
 }
