@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-14",
+  "actualizado": "2026-12-09",
   "nota": "Para agregar una ciudad nueva, añádela a esta lista. Con \"pronto\": true aparece como 'Muy pronto' sin enlace.",
   "ciudades": [
     {
@@ -210,6 +210,39 @@
         "en": "Colombia"
       },
       "url": "https://haroldco45.github.io/monteria-para-latinos/"
+    },
+    {
+      "id": "carmen-de-viboral",
+      "flag": "🇨🇴",
+      "es": "El Carmen de Viboral",
+      "en": "El Carmen de Viboral",
+      "pais": {
+        "es": "Colombia",
+        "en": "Colombia"
+      },
+      "url": "https://carmen-de-viboral-para-latinos.netlify.app/"
+    },
+    {
+      "id": "shenzhen",
+      "flag": "🇨🇳",
+      "es": "Shenzhen",
+      "en": "Shenzhen",
+      "pais": {
+        "es": "China",
+        "en": "China"
+      },
+      "url": "https://shenzhen-para-latinos.netlify.app/"
+    },
+    {
+      "id": "nuqui",
+      "flag": "🇨🇴",
+      "es": "Nuquí",
+      "en": "Nuquí",
+      "pais": {
+        "es": "Colombia",
+        "en": "Colombia"
+      },
+      "url": "https://nuqui-para-latinos.netlify.app/"
     }
   ]
 }
